@@ -1,4 +1,4 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -26,13 +26,13 @@ body {
     color: #1e293b;
 }
 
-.header-controls{
-    display:flex;
+.header-controls {
+    display: flex;
     gap: 1rem;
     align-items: center;
 }
 
-.dropdown{
+.dropdown {
     position: relative;
     background: white;
     border: 1px solid #d1d5db;
@@ -42,7 +42,7 @@ body {
     cursor: pointer;
 }
 
-.date-picker{
+.date-picker {
     background: white;
     border: 1px solid #d1d5db;
     border-radius: 8px;
@@ -54,77 +54,82 @@ body {
 }
 
 .export-btn {
-  background: #ea580c;
-  color: white;
-  border: none;
-  border-radius: 8px;
-  padding: 0.5rem 1rem;
-  font-size: 0.875rem;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
+    background: #ea580c;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
 }
 
 .main-content {
-  padding: 2rem;
-  max-width: 1400px;
-  margin: 0 auto;
+    padding: 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
 }
 
 .dashboard-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr 350px;
-  gap: 2rem;
-  margin-bottom: 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr 350px;
+    gap: 2rem;
+    margin-bottom: 2rem;
 }
 
 .card {
-  background: white;
-  border-radius: 12px;
-  padding: 1.5rem;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
 }
 
-.card-header{
+.card-header {
     display: flex;
     justify-content: space-between;
     align-items: center;
     margin-bottom: 1rem;
 }
-.card-title{
+
+.card-title {
     font-size: 1 rem;
     font-weight: 600;
     color: #374151;
 }
-.card-menu{
+
+.card-menu {
     background: none;
     border: none;
     color: #9ca3af;
     cursor: pointer;
     padding: 0.25rem;
 }
-.amount{
-    font-size:2rem;
+
+.amount {
+    font-size: 2rem;
     font-weight: 700;
     margin-bottom: 0.5rem;
 }
-.change{
+
+.change {
     font-size: 0.875rem;
-    color: rgb(89,196,89);
+    color: rgb(89, 196, 89);
     display: flex;
     align-items: center;
     gap: 0.25rem;
 }
 
-.my-card{
+.my-card {
     background: linear-gradient(135deg, #059669 0%, #10b981 100%);
     color: white;
     position: relative;
     overflow: hidden;
 }
-.card-chip{
-    width:32px;
+
+.card-chip {
+    width: 32px;
     height: 24px;
     background: #fbbf24;
     border-radius: 4px;
@@ -132,8 +137,8 @@ body {
     position: relative;
 }
 
-.card-chip::after{
-    content:'';
+.card-chip::after {
+    content: '';
     position: absolute;
     top: 4px;
     left: 4px;
@@ -142,57 +147,187 @@ body {
     background: #92400e;
     border-radius: 2px;
 }
-.card-number{
+
+.card-number {
     font-size: 1.25rem;
     letter-spacing: 0.1rem;
     margin-bottom: 1rem;
     font-family: 'Courier New', monospace;
 }
-.card-logo{
-    position:absolute;
+
+.card-logo {
+    position: absolute;
     bottom: 1rem;
     right: 1rem;
     display: flex;
     gap: -8px;
 }
-.card-logo-circle{
+
+.card-logo-circle {
     width: 24px;
     height: 24px;
     border-radius: 50%;
 }
-.logo-red{
+
+.logo-red {
     background: #ef4444;
 }
-.logo-orange{
+
+.logo-orange {
     background: #f59e0b;
     margin-left: -8px;
 }
 
-.spending-section{
+.spending-section {
     margin-top: 2rem;
 }
 
-.spending-limit{
+.spending-limit {
     font-size: 1.25rem;
     font-weight: 700;
     color: #1e293b;
 }
 
-.spending-used{
+.spending-used {
     font-size: 0.875rem;
     color: #6b7280;
     margin-bottom: 0.5rem;
 }
 
-.progress-bar{
+.progress-bar {
     height: 6px;
     background: #f3f4f6;
     border-radius: 3px;
     overflow: hidden;
 }
-.progress-fill{
+
+.progress-fill {
     height: 100%;
     background: #ea580c;
     width: 37%;
     border-radius: 3px;
+}
+
+.chart-section {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+}
+
+.chart-container {
+    height: 300px;
+    position: relative;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    padding: 1rem;
+    background: f8fafc;
+    margin-top: 1rem;
+}
+
+.chart-bar {
+    width: 40px;
+    background: #e5e7eb;
+    border-radius: 4px 4px 0 0;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+}
+
+.chart-bar.active {
+    background: linear-gradient(to top, #ea580c, #fb923c);
+}
+
+.chart-bar-income {
+    background: #10b981;
+    margin-bottom: 4px;
+    border-radius: 4px;
+}
+
+.chart-bar-expense {
+    background: #ea580c;
+    border-radius: 4px;
+}
+
+.chart-labels {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 0.75rem;
+    color: #6b7280;
+}
+
+.expenses-breakdown {
+    margin-top: 1rem;
+}
+
+.total-expenses {
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.period-tabs {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 1rem;
+    font-size: 0.875rem;
+}
+
+.period-tab {
+    color: #6b7280;
+    cursor: pointer;
+}
+
+.period-tab.active {
+    color: #1e293b;
+    font-weight: 600;
+}
+
+.period-amounts {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    font-size: 0.875rem;
+    color: #6b7280;
+}
+
+.period-values {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.color-bar {
+    height: 6px;
+    border-radius: 3px;
+    background: linear-gradient(to right, #ea580c, #f59e0b, #eab308, #10b981);
+    margin-bottom: 1rem;
+}
+
+.expense-categories {
+    list-style: none;
+}
+
+.expense-category {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.category-info {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.category-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
 }
